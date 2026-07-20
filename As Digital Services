@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Digital Service - Your Local Digital Partner</title>
+    <!-- Tailwind CSS for Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; scroll-behavior: smooth; }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+</head>
+<body class="bg-[#f8f9fa] text-gray-800">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-white shadow-sm sticky top-0 z-40 border-b">
+        <div class="max-w-6xl mx-auto px-4 py-2.5 flex justify-between items-center">
+            <!-- Logo Section matching your uploaded image -->
+            <div class="flex items-center gap-2.5">
+                <img src="1000237399.jpg" alt="AS Digital Service Logo" class="w-10 h-10 rounded-full object-cover border border-amber-400 shadow-sm">
+                <div class="leading-tight">
+                    <h1 class="text-sm font-extrabold tracking-wide text-[#0f3460]">AS DIGITAL</h1>
+                    <span class="text-[10px] text-amber-500 tracking-widest uppercase font-bold">Service</span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <!-- Desktop Language Switcher -->
+                <div class="hidden md:flex bg-gray-50 border rounded-md text-xs">
+                    <button class="lang-btn active px-3 py-1.5 font-semibold bg-white shadow-sm border-r text-gray-800">EN</button>
+                    <button class="lang-btn px-3 py-1.5 text-gray-500 border-r hover:text-gray-800 transition">हिंदी</button>
+                    <button class="lang-btn px-3 py-1.5 text-gray-500 hover:text-gray-800 transition">اردو</button>
+                </div>
+                <!-- Hamburger Menu Button -->
+                <button id="openMenuBtn" class="text-[#0f3460] text-2xl focus:outline-none md:hidden p-1">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mobileMenu" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="fixed top-0 left-0 w-full h-full bg-white overflow-y-auto flex flex-col">
+            <!-- Top Dark Bar -->
+            <div class="bg-[#0f3460] text-white text-[11px] flex justify-between px-4 py-2.5">
+                <div class="flex gap-4">
+                    <a href="tel:+919381318841"><i class="fas fa-phone-alt"></i> +91 93813 18841</a>
+                    <a href="https://wa.me/919381318841"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Find Us</a>
+            </div>
+            
+            <!-- Menu Header -->
+            <div class="flex justify-between items-center px-4 py-3 border-b">
+                <div class="flex items-center gap-2">
+                    <img src="1000237399.jpg" alt="Logo" class="w-8 h-8 rounded-full object-cover border border-amber-400">
+                    <div class="leading-tight">
+                        <h1 class="text-xs font-bold text-[#0f3460]">AS DIGITAL</h1>
+                        <span class="text-[9px] text-amber-500 tracking-widest uppercase font-bold">Service</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="flex bg-gray-50 border rounded-md text-[10px]">
+                        <button class="mobile-lang-btn active px-2 py-1 font-bold bg-white shadow-sm border-r text-gray-800">EN</button>
+                        <button class="mobile-lang-btn px-2 py-1 text-gray-400 border-r">हिंदी</button>
+                        <button class="mobile-lang-btn px-2 py-1 text-gray-400">اردو</button>
+                    </div>
+                    <button id="closeMenuBtn" class="text-xl text-gray-800 font-bold focus:outline-none px-2">✕</button>
+                </div>
+            </div>
+
+            <!-- Menu Links -->
+            <div class="flex-grow">
+                <ul class="text-sm font-semibold text-gray-700">
+                    <li class="border-b"><a href="#" class="block px-4 py-4 text-amber-600 font-bold">Home</a></li>
+                    <li class="border-b"><a href="#services-list" class="block px-4 py-4 menu-link">Services</a></li>
+                    <li class="border-b"><a href="#request-form" class="block px-4 py-4 menu-link">Request Service</a></li>
+                    <li class="border-b"><a href="#" class="block px-4 py-4 menu-link">About Us</a></li>
+                    <li class="border-b"><a href="#" class="block px-4 py-4 menu-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="p-4 bg-gray-50 border-t">
+                <a href="#request-form" class="menu-link block w-full text-center bg-[#0f3460] text-white py-3.5 rounded font-bold shadow-md">
+                    Request Service
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="text-center py-12 px-4 bg-gradient-to-b from-blue-50 to-[#f8f9fa]">
+        <div class="flex justify-center mb-4">
+            <img src="1000237399.jpg" alt="AS Logo" class="w-20 h-20 rounded-full shadow-md border-2 border-amber-400 object-cover">
+        </div>
+        <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-4 py-1.5 rounded-full">Your Local Digital Service Partner</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold text-[#0f3460] mt-4 mb-3">Simplifying Digital Services for You</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto text-sm md:text-base">Expert assistance for all your government, banking, travel, and digital payment needs.</p>
+        
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="#request-form" class="bg-[#0f3460] text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-blue-900 transition flex items-center gap-2">
+                Request Service <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="max-w-6xl mx-auto px-4 py-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="tel:+919381318841" class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4 hover:shadow-md transition">
+                <div class="bg-blue-50 text-blue-600 p-3 rounded-full"><i class="fas fa-phone-alt"></i></div>
+                <div>
+                    <h4 class="font-bold text-sm text-gray-800">Call Now</h4>
+                    <p class="text-xs text-blue-600 font-semibold">+91 93813 18841</p>
+                </div>
+            </a>
+            
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+                <div class="bg-amber-50 text-amber-600 p-3 rounded-full"><i class="far fa-clock"></i></div>
+                <div>
+                    <h4 class="font-bold text-sm text-gray-800">Working Hours</h4>
+                    <p class="text-[10px] text-gray-500">Mon-Sat: 4:00 PM - 6:00 PM<br>Sunday: 10:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+            
+            <a href="https://www.google.com/maps/search/?api=1&query=Sidra+Palace+Mallardev+Pally+Hyderabad" target="_blank" class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4 hover:shadow-md transition">
+                <div class="bg-blue-50 text-blue-600 p-3 rounded-full"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                    <h4 class="font-bold text-sm text-gray-800">Find Us</h4>
+                    <p class="text-[10px] text-blue-600 font-semibold">Sidra Palace, Mallardev Pally</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- DETAILED SERVICES LIST (Click to show details) -->
+    <section id="services-list" class="max-w-4xl mx-auto px-4 py-12">
+        <div class="text-center mb-8">
+            <h3 class="text-2xl font-bold text-[#0f3460]">Our Services List</h3>
+            <div class="w-12 h-1 bg-amber-400 mx-auto mt-2 rounded"></div>
+            <p class="text-sm text-gray-500 mt-2">Click on any service below to view description and details.</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 divide-y divide-gray-100 overflow-hidden" id="service-accordion">
+            <!-- Injected via JavaScript -->
+        </div>
+    </section>
+
+    <!-- REQUEST FORM SECTION -->
+    <section id="request-form" class="max-w-xl mx-auto px-4 py-10">
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+            <div class="bg-[#0f3460] text-white p-6 text-center">
+                <h3 class="text-xl font-bold">Request Service</h3>
+                <p class="text-xs mt-1 text-gray-200">Fill out the form below to request any service via WhatsApp.</p>
+            </div>
+            
+            <form id="whatsappForm" class="p-6 space-y-5 bg-white">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-800 mb-1">Full Name <span class="text-red-500">*</span></label>
+                    <input type="text" id="fullName" required placeholder="Enter your full name" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-blue-100 outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-800 mb-1">Mobile Number <span class="text-red-500">*</span></label>
+                    <input type="tel" id="mobileNumber" required value="+91 " class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-blue-100 outline-none text-sm">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-gray-800 mb-1">Select Service <span class="text-red-500">*</span></label>
+                    <select id="serviceSelect" required class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-blue-100 outline-none text-sm">
+                        <option value="" disabled selected>-- Choose a service --</option>
+                        <option value="PAN Card Services">PAN Card Services</option>
+                        <option value="Aadhaar Update Assistance">Aadhaar Update Assistance</option>
+                        <option value="Voter ID Services">Voter ID Services</option>
+                        <option value="Ration Card Services">Ration Card Services</option>
+                        <option value="Income Certificate">Income Certificate</option>
+                        <option value="Caste Certificate">Caste Certificate</option>
+                        <option value="Residence Certificate">Residence Certificate</option>
+                        <option value="E-Shram Card">E-Shram Card</option>
+                        <option value="Ayushman Bharat Card">Ayushman Bharat Card</option>
+                        <option value="PM Kisan Registration">PM Kisan Registration</option>
+                        <option value="Labour Card Services">Labour Card Services</option>
+                        <option value="Electricity Bill Payment">Electricity Bill Payment</option>
+                        <option value="Mobile Recharge">Mobile Recharge</option>
+                        <option value="DTH Recharge">DTH Recharge</option>
+                        <option value="Fastag Recharge">Fastag Recharge</option>
+                        <option value="Money Transfer">Money Transfer</option>
+                        <option value="AEPS Cash Withdrawal">AEPS Cash Withdrawal</option>
+                        <option value="Mini Statement">Mini Statement</option>
+                        <option value="Bank Account Opening Assistance">Bank Account Opening Assistance</option>
+                        <option value="Insurance Services">Insurance Services</option>
+                        <option value="Digital Signature (DSC)">Digital Signature (DSC)</option>
+                        <option value="Online Form Filling">Online Form Filling</option>
+                        <option value="Railway Ticket Booking">Railway Ticket Booking</option>
+                        <option value="Flight Ticket Booking">Flight Ticket Booking</option>
+                        <option value="Bus Ticket Booking">Bus Ticket Booking</option>
+                        <option value="Hotel Booking">Hotel Booking</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-800 mb-1">Additional Message (Optional)</label>
+                    <textarea id="message" rows="2" placeholder="Any specific requirements..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-blue-100 outline-none text-sm"></textarea>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <input type="checkbox" id="terms" required class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <label for="terms" class="text-xs text-gray-600">I Agree to the Terms & Conditions</label>
+                </div>
+                
+                <button type="submit" class="w-full bg-[#1dbf73] hover:bg-[#1aa362] text-white font-bold py-3.5 rounded-lg shadow-md transition flex items-center justify-center gap-2 mt-4 text-sm">
+                    Submit Request via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#123962] text-white pt-10 pb-6 px-6 border-t-[6px] border-[#0a233f]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
+            <div>
+                <div class="flex items-center gap-2.5 mb-3">
+                    <img src="1000237399.jpg" alt="Logo" class="w-9 h-9 rounded-full object-cover border border-amber-400">
+                    <h2 class="text-lg font-bold">AS Digital Service</h2>
+                </div>
+                <div class="flex gap-3 mt-4">
+                    <a href="https://wa.me/919381318841" class="bg-[#25D366] w-9 h-9 rounded-full flex items-center justify-center text-white"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:+919381318841" class="bg-amber-600 w-9 h-9 rounded-full flex items-center justify-center text-white"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-white font-bold mb-4 text-sm">Quick Links</h3>
+                <ul class="text-sm text-blue-200 space-y-2">
+                    <li><a href="#" class="hover:text-white transition">Charges</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy & Safety</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold mb-4 text-sm">Contact Information</h3>
+                <ul class="text-sm text-blue-200 space-y-3">
+                    <li>Sidra Palace, Mallardev Pally<br>Hyderabad - 500005</li>
+                    <li><i class="fas fa-phone-alt text-gray-400 mr-2"></i> +91 93813 18841</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- IMPORTANT NOTICE BOX -->
+        <div class="max-w-6xl mx-auto mb-6">
+            <div class="bg-[#1b4372] border border-[#2b5a92] rounded-md p-4 flex gap-4 items-start shadow-inner">
+                <div class="text-amber-400 text-xl mt-0.5"><i class="fas fa-shield-alt"></i></div>
+                <div>
+                    <h4 class="text-amber-400 font-semibold text-sm mb-1">Important Notice</h4>
+                    <p class="text-xs text-blue-100">AS Digital Service is a private digital assistance platform and is not an official government application.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-blue-800/50 pt-4 text-center">
+            <p class="text-[11px] text-blue-300">&copy; 2026 AS Digital Service. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. Mobile Menu Handling
+        const mobileMenu = document.getElementById('mobileMenu');
+        const openMenuBtn = document.getElementById('openMenuBtn');
+        const closeMenuBtn = document.getElementById('closeMenuBtn');
+        const menuLinks = document.querySelectorAll('.menu-link');
+
+        openMenuBtn.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
+        closeMenuBtn.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        menuLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 2. Language Switcher Toggle
+        const setupLangToggle = (buttonsClass) => {
+            const btns = document.querySelectorAll(buttonsClass);
+            btns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    btns.forEach(b => {
+                        b.classList.remove('active', 'bg-white', 'shadow-sm', 'text-gray-800', 'font-bold', 'font-semibold');
+                        b.classList.add('text-gray-400');
+                    });
+                    btn.classList.add('active', 'bg-white', 'shadow-sm', 'text-gray-800', 'font-bold');
+                    btn.classList.remove('text-gray-400');
+                });
+            });
+        };
+        setupLangToggle('.lang-btn');
+        setupLangToggle('.mobile-lang-btn');
+
+        // 3. Complete Services List with Accordion Details
+        const allServices = [
+            { name: "PAN Card Services", desc: "Assistance with new PAN card application, corrections, updates, and reprint services." },
+            { name: "Aadhaar Update Assistance", desc: "Help with booking appointments and proper guidance for updating demographic details securely." },
+            { name: "Voter ID Services", desc: "New voter registration, address changes, corrections, and digital EPIC download." },
+            { name: "Ration Card Services", desc: "Guidance for new applications, adding family members, and e-KYC updates." },
+            { name: "Income Certificate", desc: "Online application and documentation assistance for Income Certificates." },
+            { name: "Caste Certificate", desc: "Online application and documentation assistance for Caste Certificates." },
+            { name: "Residence Certificate", desc: "Online application and documentation assistance for Domicile/Residence Certificates." },
+            { name: "E-Shram Card", desc: "Quick registration and updates for your national unorganized worker database card." },
+            { name: "Ayushman Bharat Card", desc: "Check eligibility and register for your health insurance card securely." },
+            { name: "PM Kisan Registration", desc: "Assistance with new farmer registration and e-KYC updates for PM Kisan." },
+            { name: "Labour Card Services", desc: "Registration, renewal, and benefit claim assistance for Labour Cards." },
+            { name: "Electricity Bill Payment", desc: "Instant and secure payment of your monthly electricity
